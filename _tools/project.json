@@ -1,0 +1,21 @@
+{
+  "key": "0010",
+  "folder": "0010 - (Vet) Diego Matos",
+  "slug": "diego",
+  "brand": "Dr. Diego Matos",
+  "person": "Dr. Diego Matos da Silva",
+  "first": "Diego",
+  "honorific": "Dr.",
+  "crmv": "CRMV-MS 6849",
+  "phone": "556793321889",
+  "display": "(67) 9332-1889",
+  "instagram": "diegoneurovet",
+  "facebook": "",
+  "repo": "diego-matos-vet",
+  "header_mark": "logo-diego-mark.png",
+  "footer_logo": "logo-diego-full.svg",
+  "hero": "diego-hero.jpg",
+  "about": "diego-sobre.jpg",
+  "og": "og-diego.png",
+  "videos": false
+}
